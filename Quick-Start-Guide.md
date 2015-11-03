@@ -49,7 +49,7 @@ This section describes how to build the crosswalk-tizen project using gbs.
  The value of 'Arch' should be changed according to the architecture which you wish to build for.  
 Supported architectures are i586, x86_64, armv7l and aarch64.
  
-5. After successfully building, GBS moves the generated crosswalk-tizen RPM package into the output directory which is  ~/GBS-ROOT/local/repos/— <Release_ID>/— <Arch>.1. 1. * * 
+5. After successfully building, GBS moves the generated crosswalk-tizen RPM package into the output directory which is ~/GBS-ROOT/local/repos/*&lt;Release_ID&gt;*/*&lt;Arch&gt;*.
 
 ## Create a Crosswalk Tizen Web Application
 Refer to the [Getting Started](https://developer.tizen.org/development/getting-started/web-application) page to create your first crosswalk-tizen web application.
