@@ -17,7 +17,7 @@ This section describes how to build the crosswalk-tizen project using gbs.
         $ vi ~/.gbs.conf
 
 
-    ```
+```
     [general]
     profile = profile.tizen3.0_mobile
     
@@ -26,9 +26,9 @@ This section describes how to build the crosswalk-tizen project using gbs.
     
     [repo.tizen3.0_arm]
     url = http://download.tizen.org/snapshots/tizen/mobile/latest/repos/arm-wayland/packages/
-    ```
+```
 
-    The url valuein the gbs.conf file should be set according to your profile and architecture:
+    The url value in the gbs.conf file should be set according to your profile and architecture:
 
     | Profile         	| Arch  	| url                                                                                        	|
     |-----------------	|-------	|--------------------------------------------------------------------------------------------	|
